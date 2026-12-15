@@ -454,4 +454,4 @@ ip配置报错: ip: either "dev" is duplicate, or "type" is garbage
 
 [返回目录](../README.md)
 
-直接开始下一节说明: [应用设计说明](./ch04-00.application_design.md)
+[下一章节](./ch04-00.application_design.md)

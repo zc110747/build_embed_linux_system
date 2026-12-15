@@ -160,3 +160,9 @@ iomem = ioremap(DEVICE_PHYS_ADDR, DEVICE_SIZE);
 1. 多线程编程，确保共享变量的读写操作按照正确的顺序执行，避免数据竞争
 2. 硬件设备驱动，确保对硬件寄存器的读写操作按照正确的顺序执行，避免硬件错误
 3. 编译器优化中，防止对内存操作的重排序，保证程序的正确性
+
+## next_chapter
+
+[返回目录](../README.md)
+
+[下一章节](./end_appendix-04.interview_app.md)
